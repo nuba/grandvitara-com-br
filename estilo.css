@@ -26,5 +26,6 @@ table { border-collapse: collapse; font-size: .9rem; }
 caption { padding-bottom: .4rem; text-align: left; font-weight: 600; }
 th, td { padding: .35rem .6rem; border: 1px solid var(--line); text-align: left; vertical-align: top; }
 th { background: #f7f7f7; font-weight: 600; }
-footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .9rem; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .8rem; }
+.origem { font-size: .85rem; }
 video { display: block; max-width: min(100%, 26rem); max-height: 34rem; }
