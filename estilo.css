@@ -29,3 +29,4 @@ th { background: #f7f7f7; font-weight: 600; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .8rem; }
 .origem { font-size: .85rem; }
 video { display: block; max-width: min(100%, 26rem); max-height: 34rem; }
+.baixar { display: inline-block; margin-top: .3rem; font-size: .9rem; }
